@@ -2,6 +2,10 @@
 
 Use interquartile-range fences to identify values that may deserve closer review.
 
+## Live Streamlit app
+
+[Open IQR Outlier Review](https://iqr-outlier-review-hbun2xwjzmnisktcnjsrwu.streamlit.app/)
+
 ## Overview
 
 The IQR is the distance between the 75th and 25th percentiles. Fences based on the IQR are less affected by extreme observations than mean-and-standard-deviation rules.
